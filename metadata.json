@@ -1,0 +1,6 @@
+{
+  "name": "소록소록",
+  "description": "예쁘고 맛있는 퓨전디저트 답례품 전문점 소록소록. 말차·블루베리·흑임자·단호박 떡케이크, 쌀찜카스테라, 오란다, 소소젤리, 백일떡·돌 답례품과 원데이 클래스를 경기도 시흥시 플랑드르 1075호에서 만나보세요.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
